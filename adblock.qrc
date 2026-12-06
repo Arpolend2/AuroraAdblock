@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/AdblockCover.qml</file>
+        <file>qml/FilterMenu.qml</file>
+        <file>qml/rules.js</file>
+    </qresource>
+</RCC>

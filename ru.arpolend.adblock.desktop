@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.arpolend.adblock
+Exec=/usr/bin/ru.arpolend.adblock
+Name=Adblock
+Name[ru]=Блокировка рекламы
+
+[X-Aurora-Application]
+Orientation=All
+IconMode=Crop
+
+[X-Application]
+Permissions=Internet
+OrganizationName=ru.arpolend
+ApplicationName=adblock
