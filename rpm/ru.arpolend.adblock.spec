@@ -2,7 +2,7 @@ Name:       ru.arpolend.adblock
 Summary:    Hosts-based ad blocking helper for Aurora OS
 Version:    1.0.0
 Release:    7
-License:    MIT
+License:    WTFPL
 Source0:    %{name}-%{version}.tar.bz2
 
 BuildRequires: cmake
